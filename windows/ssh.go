@@ -271,10 +271,10 @@ func createManifestSshDisabled(appName string) string {
 	manifestContent := fmt.Sprintf(`---
 applications:
 - name: %s
-  stack: windows
+  stack: %s
   features:
     ssh: false
-`, appName)
+`, appName, Config.GetWindowsStack())
 	err = os.WriteFile(manifestFile, []byte(manifestContent), 0644)
 	Expect(err).ToNot(HaveOccurred())
 
