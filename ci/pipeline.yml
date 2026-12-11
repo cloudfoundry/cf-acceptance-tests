@@ -9,6 +9,16 @@ resources:
     pool: cats
     private_key: ((ard_wg_gitbot_ssh_key.private_key))
 
+- name: daily
+  type: time
+  icon: clock-outline
+  source:
+    interval: 24h
+    start: "9:00 AM"
+    stop: "9:30 AM"
+    location: Europe/Berlin
+    days: [Monday, Tuesday, Wednesday, Thursday, Friday]
+
 - name: relint-envs
   type: git
   icon: github
@@ -87,8 +97,9 @@ jobs:
   public: true
   plan:
   - in_parallel:
-    - get: cf-acceptance-tests-develop
+    - get: daily
       trigger: true
+    - get: cf-acceptance-tests-develop
     - get: runtime-ci
 
   - task: run-cats-unit-tests
