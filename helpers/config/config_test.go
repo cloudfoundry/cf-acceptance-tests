@@ -363,7 +363,7 @@ var _ = Describe("Config", func() {
 		Expect(config.GetCredHubBrokerClientCredential()).To(Equal("credhub_admin_client"))
 		Expect(config.GetCredHubLocation()).To(Equal("https://credhub.service.cf.internal:8844"))
 
-		Expect(config.GetStacks()).To(ConsistOf("cflinuxfs4"))
+		Expect(config.GetStacks()).To(ConsistOf("cflinuxfs5"))
 		Expect(config.GetDotnetCoreAssetPaths()).To(BeEmpty())
 
 		Expect(config.GetBinaryBuildpackName()).To(Equal("binary_buildpack"))
