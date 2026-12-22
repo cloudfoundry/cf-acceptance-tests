@@ -276,7 +276,7 @@ func getDefaults() config {
 
 	defaults.NamePrefix = ptrToString("CATS")
 
-	defaults.Stacks = &[]string{"cflinuxfs4"}
+	defaults.Stacks = &[]string{"cflinuxfs5"}
 
 	defaults.Origin = ptrToString("")
 
