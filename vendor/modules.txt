@@ -76,7 +76,7 @@ github.com/google/go-cmp/cmp/internal/value
 github.com/google/go-tpm/legacy/tpm2
 github.com/google/go-tpm/tpmutil
 github.com/google/go-tpm/tpmutil/tbs
-# github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b
+# github.com/google/pprof v0.0.0-20261226191747-6a9d7e0fa8d5
 ## explicit; go 1.26.0
 github.com/google/pprof/profile
 # github.com/gorilla/websocket v1.5.3
@@ -111,7 +111,7 @@ github.com/mholt/archiver/v3
 # github.com/nwaples/rardecode v1.1.0
 ## explicit
 github.com/nwaples/rardecode
-# github.com/onsi/ginkgo/v2 v2.40.0
+# github.com/onsi/ginkgo/v2 v2.41.0
 ## explicit; go 1.26.7
 github.com/onsi/ginkgo/v2
 github.com/onsi/ginkgo/v2/config
@@ -139,7 +139,7 @@ github.com/onsi/ginkgo/v2/internal/reporters
 github.com/onsi/ginkgo/v2/internal/testingtproxy
 github.com/onsi/ginkgo/v2/reporters
 github.com/onsi/ginkgo/v2/types
-# github.com/onsi/gomega v1.47.4
+# github.com/onsi/gomega v1.47.6
 ## explicit; go 1.26.7
 github.com/onsi/gomega
 github.com/onsi/gomega/format
