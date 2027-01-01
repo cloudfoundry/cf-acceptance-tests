@@ -6,7 +6,7 @@ require (
 	code.cloudfoundry.org/clock v1.98.0
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/onsi/ginkgo/v2 v2.40.2
-	github.com/onsi/gomega v1.47.2
+	github.com/onsi/gomega v1.47.6
 )
 
 require (
